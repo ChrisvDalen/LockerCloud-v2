@@ -22,4 +22,4 @@ npm run build
 npm start
 ```
 
-Node.js 22.12 or 24 and npm 11 are supported.
+Node.js 22.12 or 24 and npm 11 or 12 are supported.
